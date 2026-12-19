@@ -1,5 +1,7 @@
 # Projects
 
+See my full portfolio at **[ricozuniga.com](https://ricozuniga.com)**.
+
 ## Tetris Game
 
 **[View Tetromino on ricozuniga.com →](https://ricozuniga.com/p/tetromino/)**
