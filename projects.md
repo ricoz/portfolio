@@ -3,3 +3,9 @@
 ## Tetris Game
 
 **[View Tetromino on ricozuniga.com →](https://ricozuniga.com/p/tetromino/)**
+
+<a name="toddler-animals#"></a>
+
+## Toddler Animals
+
+**[View Toddler Animals on ricozuniga.com →](https://ricozuniga.com/p/toddler-animals/)**
