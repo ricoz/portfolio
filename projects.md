@@ -15,3 +15,7 @@ See my full portfolio at **[ricozuniga.com](https://ricozuniga.com)**.
 ## JTongits
 
 **[View JTongits on ricozuniga.com →](https://ricozuniga.com/p/jtongits/)**
+
+## Hoppy
+
+**[View Hoppy on ricozuniga.com →](https://ricozuniga.com/p/hoppy-chatbot/)**
