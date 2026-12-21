@@ -19,3 +19,7 @@ See my full portfolio at **[ricozuniga.com](https://ricozuniga.com)**.
 ## Hoppy
 
 **[View Hoppy on ricozuniga.com →](https://ricozuniga.com/p/hoppy-chatbot/)**
+
+## U-Design
+
+**[View U-Design on ricozuniga.com →](https://ricozuniga.com/p/u-design/)**
